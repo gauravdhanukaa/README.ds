@@ -14,7 +14,8 @@ Currently building (coming soon):
 - 📊 Sales data analysis and dashboard
 - 🤖 Machine learning prediction model
 - 🧠 AI/NLP mini project
-- 
+- 💻 Build & evaluate Churn model and grounded assistant
+  
 ## 🎓 Education
 Data Science & AI, IIT Roorkee (in progress)
 
